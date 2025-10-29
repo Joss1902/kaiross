@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kairos 3.7</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <div class="nav_back"></div>
+    <header>
+      <div class="logo">Kairos3.7</div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <nav id="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+      <h1>Todo lo mejor para ti</h1>
+    </section>
+
+    <section class="about" id="nosotros">
+      <h2>¿Quiénes Somos?</h2>
+      <p>
+        Somos una distribuidora comprometida con el bienestar corporal a través
+        de productos naturales, orgánicos y sostenibles. Nuestra misión es
+        llevar salud y armonía a cada hogar.
+      </p>
+    </section>
+
+    <h3 style="text-align: center; margin-top: 3rem">
+      Tabla de Productos Destacados
+    </h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Tipo</th>
+          <th>Precio</th>
+          <th>Disponibilidad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Aceite de Lavanda</td>
+          <td>Aceite esencial</td>
+          <td>$12.00</td>
+          <td>Disponible</td>
+        </tr>
+        <tr>
+          <td>Jabón de Miel</td>
+          <td>Jabón artesanal</td>
+          <td>$6.50</td>
+          <td>Disponible</td>
+        </tr>
+        <tr>
+          <td>Crema de Coco</td>
+          <td>Crema corporal</td>
+          <td>$9.90</td>
+          <td>Agotado</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section class="products" id="productos">
+      <h2>Nuestros Productos</h2>
+      <div class="product-grid">
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170"
+            alt="Aceite esencial"
+          />
+          <h3>Aceites Esenciales</h3>
+          <p>Relajación y equilibrio con aromas naturales.</p>
+        </div>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170"
+            alt="Jabón artesanal"
+          />
+          <h3>Jabones Artesanales</h3>
+          <p>Hechos a mano con ingredientes puros.</p>
+        </div>
+        <div class="product">
+          <img
+            src="https://images.unsplash.com/photo-1629732047847-50219e9c5aef?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170"
+            alt="Cremas naturales"
+          />
+          <h3>Cremas Corporales</h3>
+          <p>Hidratación profunda sin químicos agresivos.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contactooo">
+    <section class="contact" id="contacto">
+      <h2>Contáctanos</h2>
+      <form>
+        <input type="text" placeholder="Tu nombre" required />
+        <input type="email" placeholder="Tu correo electrónico" required />
+        <textarea rows="5" placeholder="Tu mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+    </div>
+
+
+    <footer>
+      <p>&copy; 2025 Esencia Viva. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const nav = document.getElementById("nav");
+        nav.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
